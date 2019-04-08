@@ -13,3 +13,6 @@ http://pandoc.org/installing.html
 Installer: provide full path to exe in settings for rst-preview-pandoc in the _Pandoc Path_ section
 
 Now we can make edits on the RST files with live preview
+
+
+https://docs.anaconda.com/restructuredtext/detailed/#youtube-videos-and-other-raw-html-in-rst-files
