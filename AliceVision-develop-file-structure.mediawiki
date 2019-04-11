@@ -1,0 +1,1419 @@
+tree [drive:][path] [/F] [/A]
+
+\---AliceVision-develop
+    |   .clang-format
+    |   .clang-tidy
+    |   .coveralls.yml
+    |   .gitignore
+    |   .gitmodules
+    |   .travis.yml
+    |   appveyor.yml
+    |   CHANGES.md
+    |   CMakeLists.txt
+    |   CODE_OF_CONDUCT.md
+    |   CONTRIBUTING.md
+    |   CONTRIBUTORS.md
+    |   COPYING.md
+    |   cudaInstallAppveyor.cmd
+    |   Dockerfile
+    |   Dockerfile_ubuntu
+    |   INSTALL.md
+    |   LICENSE-MIT-libmv.md
+    |   LICENSE-MPL2.md
+    |   README.md
+    |
+    +---ci
+    |       env.sh
+    |       install-cmake.sh
+    |       install-dependencies.sh
+    |
+    +---docs
+    |   |   ISSUE_TEMPLATE.md
+    |   |   PULL_REQUEST_TEMPLATE.md
+    |   |
+    |   +---logo
+    |   |       AliceVision.ai
+    |   |       AliceVision.png
+    |   |       AliceVision_170.png
+    |   |       AliceVision_banner.png
+    |   |
+    |   \---sphinx
+    |       |   README.txt
+    |       |
+    |       \---rst
+    |           |   bibliography.rst
+    |           |   conf.py
+    |           |   index.rst
+    |           |
+    |           +---dependencies
+    |           |       external_libs.rst
+    |           |       glfw.rst
+    |           |       openExif.rst
+    |           |       osi_clp.rst
+    |           |
+    |           +---FAQ
+    |           |       FAQ.rst
+    |           |       questions.rst
+    |           |
+    |           +---nonFree
+    |           |       patented.rst
+    |           |
+    |           +---openMVG
+    |           |   |   openMVG.rst
+    |           |   |
+    |           |   +---cameras
+    |           |   |       cameras.rst
+    |           |   |       pinholeCamera.png
+    |           |   |
+    |           |   +---features
+    |           |   |       features.rst
+    |           |   |
+    |           |   +---geometry
+    |           |   |       geometry.rst
+    |           |   |
+    |           |   +---image
+    |           |   |       image.rst
+    |           |   |
+    |           |   +---linear_programming
+    |           |   |       lp.rst
+    |           |   |
+    |           |   +---matching
+    |           |   |       KVLD_matches.jpg
+    |           |   |       matching.rst
+    |           |   |
+    |           |   +---multiview
+    |           |   |       essentialMatrix.png
+    |           |   |       fundamentalMatrix.png
+    |           |   |       homographyMatrix.png
+    |           |   |       kernelConcept.png
+    |           |   |       multiview.rst
+    |           |   |       ResectionPose.png
+    |           |   |       ResidualError.png
+    |           |   |
+    |           |   +---numeric
+    |           |   |       numeric.rst
+    |           |   |
+    |           |   +---other
+    |           |   |       pointCloudHandler.rst
+    |           |   |       vectorDrawing.rst
+    |           |   |       vectorGraphic.png
+    |           |   |
+    |           |   +---robust_estimation
+    |           |   |       ACRansac.png
+    |           |   |       robustEstimation.png
+    |           |   |       robust_estimation.rst
+    |           |   |
+    |           |   +---sfm
+    |           |   |       sfm.rst
+    |           |   |
+    |           |   \---tracks
+    |           |           featureBasedTracking.png
+    |           |           tracks.png
+    |           |           tracks.rst
+    |           |
+    |           +---openMVG_Samples
+    |           |       openMVG_Samples.rst
+    |           |
+    |           +---software
+    |           |   |   softwares.rst
+    |           |   |
+    |           |   +---colorHarmonization
+    |           |   |       color.rst
+    |           |   |       globalMultipleViewColorConsistency_PRB.png
+    |           |   |       globalMultipleViewColorConsistency_solveA.png
+    |           |   |       globalMultipleViewColorConsistency_solveB.png
+    |           |   |
+    |           |   +---localization
+    |           |   |       localization.rst
+    |           |   |
+    |           |   +---MVS
+    |           |   |       CMPMVS.rst
+    |           |   |       MVE.rst
+    |           |   |       MVS.rst
+    |           |   |       OpenMVS.rst
+    |           |   |       PMVS.rst
+    |           |   |       PMVS_result.png
+    |           |   |
+    |           |   +---SfM
+    |           |   |       ComputeFeatures.rst
+    |           |   |       ComputeMatches.rst
+    |           |   |       ComputeSfM_DataColor.rst
+    |           |   |       ComputeStructureFromKnownPoses.rst
+    |           |   |       ExportUndistortedImages.rst
+    |           |   |       GlobalSfM.rst
+    |           |   |       imagesInput.png
+    |           |   |       IncrementalSfM.rst
+    |           |   |       SfM.rst
+    |           |   |       SfMInit_ImageListing.rst
+    |           |   |       SfM_OutputFormat.rst
+    |           |   |       structureFromMotion.png
+    |           |   |
+    |           |   \---ui
+    |           |       \---SfM
+    |           |           \---control_points_registration
+    |           |                   GCP.rst
+    |           |                   gcp_edit_3Dposition.jpg
+    |           |                   gcp_edit_observation_positions.jpg
+    |           |                   gcp_edit_observation_positions_3pts.jpg
+    |           |                   gcp_gui.jpg
+    |           |                   gcp_measure_on_the_model.jpg
+    |           |                   gcp_principle.png
+    |           |                   gcp_principle.svg
+    |           |                   gcp_registration.jpg
+    |           |
+    |           +---third_party
+    |           |       third_party.rst
+    |           |
+    |           \---_themes
+    |               |   layout.html
+    |               |
+    |               \---armstrong
+    |                   |   globaltoc.html
+    |                   |   layout.html
+    |                   |   LICENSE
+    |                   |   rtd-themes.conf
+    |                   |   theme.conf
+    |                   |
+    |                   \---static
+    |                           rtd.css_t
+    |
+    \---src
+        |   CMakeLists.txt
+        |
+        +---aliceVision
+        |   |   alicevision_omp.hpp
+        |   |   CMakeLists.txt
+        |   |   prettyprint.hpp
+        |   |   types.hpp
+        |   |   unitTest.hpp
+        |   |   version.hpp
+        |   |
+        |   +---calibration
+        |   |       bestImages.cpp
+        |   |       bestImages.hpp
+        |   |       calibration.cpp
+        |   |       calibration.hpp
+        |   |       CMakeLists.txt
+        |   |       exportData.cpp
+        |   |       exportData.hpp
+        |   |       patternDetect.cpp
+        |   |       patternDetect.hpp
+        |   |
+        |   +---camera
+        |   |       camera.hpp
+        |   |       cameraCommon.hpp
+        |   |       cameraUndistortImage.hpp
+        |   |       CMakeLists.txt
+        |   |       IntrinsicBase.hpp
+        |   |       IntrinsicInitMode.hpp
+        |   |       Pinhole.hpp
+        |   |       PinholeBrown.hpp
+        |   |       pinholeBrown_test.cpp
+        |   |       PinholeFisheye.hpp
+        |   |       PinholeFisheye1.hpp
+        |   |       pinholeFisheye1_test.cpp
+        |   |       pinholeFisheye_test.cpp
+        |   |       PinholeRadial.hpp
+        |   |       pinholeRadial_test.cpp
+        |   |
+        |   +---colorHarmonization
+        |   |       CMakeLists.txt
+        |   |       CommonDataByPair.hpp
+        |   |       CommonDataByPair_fullFrame.hpp
+        |   |       CommonDataByPair_matchedPoints.hpp
+        |   |       CommonDataByPair_vldSegment.hpp
+        |   |       GainOffsetConstraintBuilder.cpp
+        |   |       GainOffsetConstraintBuilder.hpp
+        |   |       gainOffsetConstraintBuilder_test.cpp
+        |   |
+        |   +---dataio
+        |   |       CMakeLists.txt
+        |   |       FeedProvider.cpp
+        |   |       FeedProvider.hpp
+        |   |       IFeed.cpp
+        |   |       IFeed.hpp
+        |   |       ImageFeed.cpp
+        |   |       ImageFeed.hpp
+        |   |       VideoFeed.cpp
+        |   |       VideoFeed.hpp
+        |   |
+        |   +---depthMap
+        |   |   |   CMakeLists.txt
+        |   |   |   DepthSimMap.cpp
+        |   |   |   DepthSimMap.hpp
+        |   |   |   RcTc.cpp
+        |   |   |   RcTc.hpp
+        |   |   |   RefineRc.cpp
+        |   |   |   RefineRc.hpp
+        |   |   |   SemiGlobalMatchingParams.cpp
+        |   |   |   SemiGlobalMatchingParams.hpp
+        |   |   |   SemiGlobalMatchingRc.cpp
+        |   |   |   SemiGlobalMatchingRc.hpp
+        |   |   |   SemiGlobalMatchingRcTc.cpp
+        |   |   |   SemiGlobalMatchingRcTc.hpp
+        |   |   |   SemiGlobalMatchingVolume.cpp
+        |   |   |   SemiGlobalMatchingVolume.hpp
+        |   |   |
+        |   |   \---cuda
+        |   |       |   commonStructures.hpp
+        |   |       |   PlaneSweepingCuda.cpp
+        |   |       |   PlaneSweepingCuda.hpp
+        |   |       |
+        |   |       +---deviceCommon
+        |   |       |       device_color.cu
+        |   |       |       device_eig33.cu
+        |   |       |       device_global.cu
+        |   |       |       device_matrix.cu
+        |   |       |       device_operators.h
+        |   |       |       device_patch_es.cu
+        |   |       |       device_patch_es_glob.hpp
+        |   |       |       device_simStat.cu
+        |   |       |
+        |   |       \---planeSweeping
+        |   |               device_code.cu
+        |   |               device_code_fuse.cu
+        |   |               device_code_refine.cu
+        |   |               device_code_volume.cu
+        |   |               device_utils.cu
+        |   |               device_utils.h
+        |   |               host_utils.h
+        |   |               plane_sweeping_cuda.cu
+        |   |               plane_sweeping_cuda.hpp
+        |   |
+        |   +---feature
+        |   |   |   CMakeLists.txt
+        |   |   |   Descriptor.hpp
+        |   |   |   feature.hpp
+        |   |   |   FeaturesPerView.cpp
+        |   |   |   FeaturesPerView.hpp
+        |   |   |   features_test.cpp
+        |   |   |   ImageDescriber.cpp
+        |   |   |   ImageDescriber.hpp
+        |   |   |   imageDescriberCommon.cpp
+        |   |   |   imageDescriberCommon.hpp
+        |   |   |   KeypointSet.hpp
+        |   |   |   PointFeature.hpp
+        |   |   |   Regions.hpp
+        |   |   |   regionsFactory.hpp
+        |   |   |   RegionsPerView.hpp
+        |   |   |   selection.cpp
+        |   |   |   selection.hpp
+        |   |   |   svgVisualization.cpp
+        |   |   |   svgVisualization.hpp
+        |   |   |
+        |   |   +---akaze
+        |   |   |       AKAZE.cpp
+        |   |   |       AKAZE.hpp
+        |   |   |       descriptorLIOP.cpp
+        |   |   |       descriptorLIOP.hpp
+        |   |   |       descriptorMLDB.hpp
+        |   |   |       descriptorMSURF.hpp
+        |   |   |       ImageDescriber_AKAZE.cpp
+        |   |   |       ImageDescriber_AKAZE.hpp
+        |   |   |
+        |   |   +---cctag
+        |   |   |       ImageDescriber_CCTAG.cpp
+        |   |   |       ImageDescriber_CCTAG.hpp
+        |   |   |
+        |   |   +---openCV
+        |   |   |       ImageDescriber_AKAZE_OCV.cpp
+        |   |   |       ImageDescriber_AKAZE_OCV.hpp
+        |   |   |       ImageDescriber_SIFT_OCV.cpp
+        |   |   |       ImageDescriber_SIFT_OCV.hpp
+        |   |   |
+        |   |   \---sift
+        |   |           ImageDescriber_SIFT.hpp
+        |   |           ImageDescriber_SIFT_popSIFT.cpp
+        |   |           ImageDescriber_SIFT_popSIFT.hpp
+        |   |           ImageDescriber_SIFT_vlfeat.hpp
+        |   |           ImageDescriber_SIFT_vlfeatFloat.hpp
+        |   |           SIFT.cpp
+        |   |           SIFT.hpp
+        |   |
+        |   +---fuseCut
+        |   |       CMakeLists.txt
+        |   |       DelaunayGraphCut.cpp
+        |   |       DelaunayGraphCut.hpp
+        |   |       delaunayGraphCutTypes.hpp
+        |   |       Fuser.cpp
+        |   |       Fuser.hpp
+        |   |       LargeScale.cpp
+        |   |       LargeScale.hpp
+        |   |       MaxFlow_AdjList.cpp
+        |   |       MaxFlow_AdjList.hpp
+        |   |       MaxFlow_CSR.cpp
+        |   |       MaxFlow_CSR.hpp
+        |   |       OctreeTracks.cpp
+        |   |       OctreeTracks.hpp
+        |   |       ReconstructionPlan.cpp
+        |   |       ReconstructionPlan.hpp
+        |   |       VoxelsGrid.cpp
+        |   |       VoxelsGrid.hpp
+        |   |
+        |   +---geometry
+        |   |       CMakeLists.txt
+        |   |       Frustum.hpp
+        |   |       frustumIntersection_test.cpp
+        |   |       HalfPlane.hpp
+        |   |       halfSpaceIntersection_test.cpp
+        |   |       Pose3.hpp
+        |   |       rigidTransformation3D.cpp
+        |   |       rigidTransformation3D.hpp
+        |   |       rigidTransformation3D_test.cpp
+        |   |       Similarity3.hpp
+        |   |
+        |   +---gpu
+        |   |       CMakeLists.txt
+        |   |       gpu.cpp
+        |   |       gpu.hpp
+        |   |
+        |   +---graph
+        |   |       CMakeLists.txt
+        |   |       connectedComponent.hpp
+        |   |       connectedComponent_test.cpp
+        |   |       graph.hpp
+        |   |       IndexedGraph.hpp
+        |   |       indexedGraphGraphvizExport.hpp
+        |   |       Triplet.hpp
+        |   |       triplet_test.cpp
+        |   |
+        |   +---image
+        |   |   |   all.hpp
+        |   |   |   CMakeLists.txt
+        |   |   |   concat.hpp
+        |   |   |   convertion.hpp
+        |   |   |   convolution.cpp
+        |   |   |   convolution.hpp
+        |   |   |   convolutionBase.hpp
+        |   |   |   diffusion.hpp
+        |   |   |   drawing.hpp
+        |   |   |   drawing_test.cpp
+        |   |   |   filtering.cpp
+        |   |   |   filtering.hpp
+        |   |   |   filtering_test.cpp
+        |   |   |   Image.hpp
+        |   |   |   image_test.cpp
+        |   |   |   io.cpp
+        |   |   |   io.hpp
+        |   |   |   io_test.cpp
+        |   |   |   pixelTypes.hpp
+        |   |   |   resampling.hpp
+        |   |   |   resampling_test.cpp
+        |   |   |   Sampler.hpp
+        |   |   |   warping.hpp
+        |   |   |
+        |   |   \---image_test
+        |   |           lena.png
+        |   |           two_pixels.pgm
+        |   |           two_pixels.ppm
+        |   |           two_pixels_color.jpg
+        |   |           two_pixels_color.png
+        |   |           two_pixels_gray.pgm
+        |   |           two_pixels_monochrome.jpg
+        |   |           two_pixels_monochrome.png
+        |   |
+        |   +---imageIO
+        |   |       CMakeLists.txt
+        |   |       image.cpp
+        |   |       image.hpp
+        |   |       imageScaledColors.cpp
+        |   |       imageScaledColors.hpp
+        |   |
+        |   +---keyframe
+        |   |       CMakeLists.txt
+        |   |       KeyframeSelector.cpp
+        |   |       KeyframeSelector.hpp
+        |   |       SharpnessSelectionPreset.hpp
+        |   |
+        |   +---lightingEstimation
+        |   |       augmentedNormals.cpp
+        |   |       augmentedNormals.hpp
+        |   |       CMakeLists.txt
+        |   |       lightingEstimation.cpp
+        |   |       lightingEstimation.hpp
+        |   |       lightingEstimation_test.cpp
+        |   |
+        |   +---linearProgramming
+        |   |   |   bisectionLP.hpp
+        |   |   |   CMakeLists.txt
+        |   |   |   ISolver.hpp
+        |   |   |   linearProgramming.hpp
+        |   |   |   linearProgramming_test.cpp
+        |   |   |   MOSEKSolver.cpp
+        |   |   |   MOSEKSolver.hpp
+        |   |   |   OSIXSolver.hpp
+        |   |   |
+        |   |   \---lInfinityCV
+        |   |           CMakeLists.txt
+        |   |           global_translations_fromTij.hpp
+        |   |           global_translations_fromTriplets.hpp
+        |   |           lInfinityCV.hpp
+        |   |           lInftyCV_global_translations_fromTij_test.cpp
+        |   |           lInftyCV_global_translations_fromTriplets_test.cpp
+        |   |           lInftyCV_resection_robust_test.cpp
+        |   |           lInftyCV_resection_test.cpp
+        |   |           lInftyCV_tijsAndXis_outlier_test.cpp
+        |   |           lInftyCV_tijsAndXis_test.cpp
+        |   |           lInftyCV_triangulation_test.cpp
+        |   |           resection.hpp
+        |   |           resection_kernel.cpp
+        |   |           resection_kernel.hpp
+        |   |           tijsAndXis_From_xi_Ri.hpp
+        |   |           tijsAndXis_From_xi_Ri_noise.hpp
+        |   |           triangulation.hpp
+        |   |           triplet_tijsAndXis_kernel.hpp
+        |   |
+        |   +---localization
+        |   |       BoundedBuffer.hpp
+        |   |       CCTagLocalizer.cpp
+        |   |       CCTagLocalizer.hpp
+        |   |       CMakeLists.txt
+        |   |       ILocalizer.hpp
+        |   |       LocalizationResult.cpp
+        |   |       LocalizationResult.hpp
+        |   |       LocalizationResult_test.cpp
+        |   |       optimization.cpp
+        |   |       optimization.hpp
+        |   |       reconstructed_regions.hpp
+        |   |       rigResection.cpp
+        |   |       rigResection.hpp
+        |   |       rigResection_test.cpp
+        |   |       VoctreeLocalizer.cpp
+        |   |       VoctreeLocalizer.hpp
+        |   |
+        |   +---matching
+        |   |   |   ArrayMatcher.hpp
+        |   |   |   ArrayMatcher_bruteForce.hpp
+        |   |   |   ArrayMatcher_cascadeHashing.hpp
+        |   |   |   ArrayMatcher_kdtreeFlann.hpp
+        |   |   |   CascadeHasher.hpp
+        |   |   |   CMakeLists.txt
+        |   |   |   filters.hpp
+        |   |   |   filters_test.cpp
+        |   |   |   Hamming.hpp
+        |   |   |   IndMatch.hpp
+        |   |   |   IndMatchDecorator.hpp
+        |   |   |   indMatch_test.cpp
+        |   |   |   io.cpp
+        |   |   |   io.hpp
+        |   |   |   matcherType.cpp
+        |   |   |   matcherType.hpp
+        |   |   |   matching_test.cpp
+        |   |   |   metric.hpp
+        |   |   |   metric_test.cpp
+        |   |   |   pairwiseAdjacencyDisplay.hpp
+        |   |   |   RegionsMatcher.cpp
+        |   |   |   RegionsMatcher.hpp
+        |   |   |
+        |   |   \---kvld
+        |   |           algorithm.cpp
+        |   |           algorithm.h
+        |   |           CMakeLists.txt
+        |   |           kvld.cpp
+        |   |           kvld.h
+        |   |           kvld_draw.h
+        |   |
+        |   +---matchingImageCollection
+        |   |       CMakeLists.txt
+        |   |       GeometricFilter.hpp
+        |   |       GeometricFilterMatrix.hpp
+        |   |       GeometricFilterMatrix_E_AC.hpp
+        |   |       GeometricFilterMatrix_F_AC.hpp
+        |   |       GeometricFilterMatrix_HGrowing.cpp
+        |   |       GeometricFilterMatrix_HGrowing.hpp
+        |   |       GeometricFilterMatrix_H_AC.hpp
+        |   |       GeometricFilterType.hpp
+        |   |       geometricFilterUtils.cpp
+        |   |       geometricFilterUtils.hpp
+        |   |       geometricFilterUtils_test.cpp
+        |   |       IImageCollectionMatcher.hpp
+        |   |       ImageCollectionMatcher_cascadeHashing.cpp
+        |   |       ImageCollectionMatcher_cascadeHashing.hpp
+        |   |       ImageCollectionMatcher_generic.cpp
+        |   |       ImageCollectionMatcher_generic.hpp
+        |   |       matchingCommon.cpp
+        |   |       matchingCommon.hpp
+        |   |       pairBuilder.cpp
+        |   |       pairBuilder.hpp
+        |   |       pairBuilder_test.cpp
+        |   |
+        |   +---mesh
+        |   |       CMakeLists.txt
+        |   |       geoMesh.hpp
+        |   |       Mesh.cpp
+        |   |       Mesh.hpp
+        |   |       MeshAnalyze.cpp
+        |   |       MeshAnalyze.hpp
+        |   |       MeshClean.cpp
+        |   |       MeshClean.hpp
+        |   |       MeshEnergyOpt.cpp
+        |   |       MeshEnergyOpt.hpp
+        |   |       meshPostProcessing.cpp
+        |   |       meshPostProcessing.hpp
+        |   |       meshVisibility.cpp
+        |   |       meshVisibility.hpp
+        |   |       Texturing.cpp
+        |   |       Texturing.hpp
+        |   |       UVAtlas.cpp
+        |   |       UVAtlas.hpp
+        |   |
+        |   +---multiview
+        |   |   |   affineSolver.cpp
+        |   |   |   affineSolver.hpp
+        |   |   |   affineSolver_test.cpp
+        |   |   |   CMakeLists.txt
+        |   |   |   conditioning.cpp
+        |   |   |   conditioning.hpp
+        |   |   |   essential.cpp
+        |   |   |   essential.hpp
+        |   |   |   essentialFivePointSolver.cpp
+        |   |   |   essentialFivePointSolver.hpp
+        |   |   |   essentialFivePointSolver_test.cpp
+        |   |   |   essentialKernelSolver.cpp
+        |   |   |   essentialKernelSolver.hpp
+        |   |   |   essentialKernelSolver_test.cpp
+        |   |   |   fundamentalKernelSolver.cpp
+        |   |   |   fundamentalKernelSolver.hpp
+        |   |   |   fundamentalKernelSolver_test.cpp
+        |   |   |   homographyKernelSolver.cpp
+        |   |   |   homographyKernelSolver.hpp
+        |   |   |   homographyKernelSolver_test.cpp
+        |   |   |   knownRotationTranslationKernel.hpp
+        |   |   |   knownRotationTranslationKernel_test.cpp
+        |   |   |   NViewDataSet.cpp
+        |   |   |   NViewDataSet.hpp
+        |   |   |   projection.cpp
+        |   |   |   projection.hpp
+        |   |   |   twoViewKernel.hpp
+        |   |   |
+        |   |   +---resection
+        |   |   |       CMakeLists.txt
+        |   |   |       P3PSolver.cpp
+        |   |   |       P3PSolver.hpp
+        |   |   |       P4PfSolver.cpp
+        |   |   |       P4PfSolver.hpp
+        |   |   |       p4pfSolver_test.cpp
+        |   |   |       P5PfrSolver.cpp
+        |   |   |       P5PfrSolver.hpp
+        |   |   |       p5pfrSolver_test.cpp
+        |   |   |       ResectionKernel.cpp
+        |   |   |       ResectionKernel.hpp
+        |   |   |       resectionKernel_test.cpp
+        |   |   |       resectionLORansac_test.cpp
+        |   |   |
+        |   |   +---rotationAveraging
+        |   |   |       CMakeLists.txt
+        |   |   |       common.hpp
+        |   |   |       l1.cpp
+        |   |   |       l1.hpp
+        |   |   |       l2.cpp
+        |   |   |       l2.hpp
+        |   |   |       rotationAveraging.hpp
+        |   |   |       rotationAveraging_test.cpp
+        |   |   |
+        |   |   +---translationAveraging
+        |   |   |       CMakeLists.txt
+        |   |   |       common.hpp
+        |   |   |       solver.hpp
+        |   |   |       solverL1Soft.cpp
+        |   |   |       solverL2Chordal.cpp
+        |   |   |       translationAveragingTest.hpp
+        |   |   |       translationAveraging_test.cpp
+        |   |   |
+        |   |   \---triangulation
+        |   |           CMakeLists.txt
+        |   |           NViewsTriangulationLORansac.hpp
+        |   |           Triangulation.cpp
+        |   |           Triangulation.hpp
+        |   |           triangulationDLT.cpp
+        |   |           triangulationDLT.hpp
+        |   |           triangulationDLT_test.cpp
+        |   |           triangulation_test.cpp
+        |   |
+        |   +---mvsData
+        |   |       CMakeLists.txt
+        |   |       Color.hpp
+        |   |       geometry.cpp
+        |   |       geometry.hpp
+        |   |       geometryTriTri.cpp
+        |   |       geometryTriTri.hpp
+        |   |       image.cpp
+        |   |       image.hpp
+        |   |       jetColorMap.cpp
+        |   |       jetColorMap.hpp
+        |   |       Matrix3x3.hpp
+        |   |       Matrix3x4.hpp
+        |   |       OrientedPoint.hpp
+        |   |       Pixel.hpp
+        |   |       Point2d.hpp
+        |   |       Point3d.hpp
+        |   |       Point4d.hpp
+        |   |       Rgb.hpp
+        |   |       Stat3d.cpp
+        |   |       Stat3d.hpp
+        |   |       StaticVector.cpp
+        |   |       StaticVector.hpp
+        |   |       structures.cpp
+        |   |       structures.hpp
+        |   |       Universe.cpp
+        |   |       Universe.hpp
+        |   |       Voxel.hpp
+        |   |
+        |   +---mvsUtils
+        |   |       CMakeLists.txt
+        |   |       common.cpp
+        |   |       common.hpp
+        |   |       fileIO.cpp
+        |   |       fileIO.hpp
+        |   |       ImagesCache.cpp
+        |   |       ImagesCache.hpp
+        |   |       MultiViewParams.cpp
+        |   |       MultiViewParams.hpp
+        |   |
+        |   +---numeric
+        |   |       Accumulator.hpp
+        |   |       CMakeLists.txt
+        |   |       LMFunctor.hpp
+        |   |       lmFunctor_test.cpp
+        |   |       MathTrait.hpp
+        |   |       numeric.cpp
+        |   |       numeric.hpp
+        |   |       numeric_test.cpp
+        |   |       polynomial.hpp
+        |   |       polynomial_test.cpp
+        |   |
+        |   +---rig
+        |   |       CMakeLists.txt
+        |   |       ResidualError.hpp
+        |   |       Rig.cpp
+        |   |       Rig.hpp
+        |   |
+        |   +---robustEstimation
+        |   |       ACRansac.hpp
+        |   |       ACRansacKernelAdaptator.hpp
+        |   |       acRansac_test.cpp
+        |   |       CMakeLists.txt
+        |   |       estimators.hpp
+        |   |       guidedMatching.hpp
+        |   |       leastMedianOfSquares.hpp
+        |   |       leastMedianOfSquares_test.cpp
+        |   |       LineKernel.hpp
+        |   |       lineKernel_test.cpp
+        |   |       lineTestGenerator.hpp
+        |   |       LORansac.hpp
+        |   |       LORansacKernelAdaptor.hpp
+        |   |       loRansac_test.cpp
+        |   |       maxConsensus.hpp
+        |   |       maxConsensus_test.cpp
+        |   |       randSampling.hpp
+        |   |       randSampling_test.cpp
+        |   |       Ransac.hpp
+        |   |       ransacTools.hpp
+        |   |       ransac_test.cpp
+        |   |       ScoreEvaluator.hpp
+        |   |
+        |   +---sensorDB
+        |   |       cameraSensors.db
+        |   |       CMakeLists.txt
+        |   |       Datasheet.cpp
+        |   |       Datasheet.hpp
+        |   |       parseDatabase.cpp
+        |   |       parseDatabase.hpp
+        |   |       parseDatabase_test.cpp
+        |   |       sensorDatabaseSort.py
+        |   |
+        |   +---sfm
+        |   |   |   BundleAdjustment.hpp
+        |   |   |   BundleAdjustmentCeres.cpp
+        |   |   |   BundleAdjustmentCeres.hpp
+        |   |   |   bundleAdjustment_test.cpp
+        |   |   |   CMakeLists.txt
+        |   |   |   filters.hpp
+        |   |   |   FrustumFilter.cpp
+        |   |   |   FrustumFilter.hpp
+        |   |   |   generateReport.cpp
+        |   |   |   generateReport.hpp
+        |   |   |   LocalBundleAdjustmentGraph.cpp
+        |   |   |   LocalBundleAdjustmentGraph.hpp
+        |   |   |   ResidualErrorFunctor.hpp
+        |   |   |   sfm.hpp
+        |   |   |   sfmFilters.cpp
+        |   |   |   sfmFilters.hpp
+        |   |   |   sfmTriangulation.cpp
+        |   |   |   sfmTriangulation.hpp
+        |   |   |
+        |   |   +---pipeline
+        |   |   |   |   CMakeLists.txt
+        |   |   |   |   pairwiseMatchesIO.hpp
+        |   |   |   |   ReconstructionEngine.hpp
+        |   |   |   |   regionsIO.cpp
+        |   |   |   |   regionsIO.hpp
+        |   |   |   |   RelativePoseInfo.cpp
+        |   |   |   |   RelativePoseInfo.hpp
+        |   |   |   |   RigSequence.cpp
+        |   |   |   |   RigSequence.hpp
+        |   |   |   |
+        |   |   |   +---global
+        |   |   |   |       CMakeLists.txt
+        |   |   |   |       GlobalSfMRotationAveragingSolver.cpp
+        |   |   |   |       GlobalSfMRotationAveragingSolver.hpp
+        |   |   |   |       GlobalSfMTranslationAveragingSolver.cpp
+        |   |   |   |       GlobalSfMTranslationAveragingSolver.hpp
+        |   |   |   |       globalSfM_test.cpp
+        |   |   |   |       MutexSet.hpp
+        |   |   |   |       ReconstructionEngine_globalSfM.cpp
+        |   |   |   |       ReconstructionEngine_globalSfM.hpp
+        |   |   |   |       reindexGlobalSfM.hpp
+        |   |   |   |       TranslationTripletKernelACRansac.hpp
+        |   |   |   |
+        |   |   |   +---localization
+        |   |   |   |       SfMLocalizationSingle3DTrackObservationDatabase.cpp
+        |   |   |   |       SfMLocalizationSingle3DTrackObservationDatabase.hpp
+        |   |   |   |       SfMLocalizer.cpp
+        |   |   |   |       SfMLocalizer.hpp
+        |   |   |   |
+        |   |   |   +---sequential
+        |   |   |   |       CMakeLists.txt
+        |   |   |   |       ReconstructionEngine_sequentialSfM.cpp
+        |   |   |   |       ReconstructionEngine_sequentialSfM.hpp
+        |   |   |   |       sequentialSfM_test.cpp
+        |   |   |   |
+        |   |   |   \---structureFromKnownPoses
+        |   |   |           StructureEstimationFromKnownPoses.cpp
+        |   |   |           StructureEstimationFromKnownPoses.hpp
+        |   |   |
+        |   |   \---utils
+        |   |           alignment.cpp
+        |   |           alignment.hpp
+        |   |           statistics.cpp
+        |   |           statistics.hpp
+        |   |           syntheticScene.cpp
+        |   |           syntheticScene.hpp
+        |   |
+        |   +---sfmData
+        |   |       CameraPose.hpp
+        |   |       CMakeLists.txt
+        |   |       colorize.cpp
+        |   |       colorize.hpp
+        |   |       Landmark.hpp
+        |   |       Rig.hpp
+        |   |       SfMData.cpp
+        |   |       SfMData.hpp
+        |   |       uid.cpp
+        |   |       uid.hpp
+        |   |       View.hpp
+        |   |
+        |   +---sfmDataIO
+        |   |       AlembicExporter.cpp
+        |   |       AlembicExporter.hpp
+        |   |       AlembicImporter.cpp
+        |   |       AlembicImporter.hpp
+        |   |       alembicIO_test.cpp
+        |   |       bafIO.cpp
+        |   |       bafIO.hpp
+        |   |       CMakeLists.txt
+        |   |       gtIO.cpp
+        |   |       gtIO.hpp
+        |   |       jsonIO.cpp
+        |   |       jsonIO.hpp
+        |   |       plyIO.cpp
+        |   |       plyIO.hpp
+        |   |       sfmDataIO.cpp
+        |   |       sfmDataIO.hpp
+        |   |       sfmDataIO_test.cpp
+        |   |       viewIO.cpp
+        |   |       viewIO.hpp
+        |   |
+        |   +---stl
+        |   |       bitmask.hpp
+        |   |       CMakeLists.txt
+        |   |       DynamicBitset.hpp
+        |   |       dynamicBitset_test.cpp
+        |   |       FlatMap.hpp
+        |   |       FlatSet.hpp
+        |   |       hash.hpp
+        |   |       indexedSort.hpp
+        |   |       mapUtils.hpp
+        |   |       stl.hpp
+        |   |
+        |   +---system
+        |   |       CMakeLists.txt
+        |   |       cmdline.hpp
+        |   |       cpu.cpp
+        |   |       cpu.hpp
+        |   |       Logger.cpp
+        |   |       Logger.hpp
+        |   |       MemoryInfo.cpp
+        |   |       MemoryInfo.hpp
+        |   |       nvtx.cpp
+        |   |       nvtx.hpp
+        |   |       system.hpp
+        |   |       Timer.cpp
+        |   |       Timer.hpp
+        |   |
+        |   +---track
+        |   |       CMakeLists.txt
+        |   |       Track.cpp
+        |   |       Track.hpp
+        |   |       track_test.cpp
+        |   |
+        |   \---voctree
+        |           CMakeLists.txt
+        |           Database.cpp
+        |           Database.hpp
+        |           databaseIO.hpp
+        |           databaseIO.tcc
+        |           DefaultAllocator.hpp
+        |           descriptorLoader.cpp
+        |           descriptorLoader.hpp
+        |           descriptorLoader.tcc
+        |           distance.hpp
+        |           kmeans_test.cpp
+        |           MutableVocabularyTree.hpp
+        |           SimpleKmeans.hpp
+        |           TreeBuilder.hpp
+        |           VocabularyTree.cpp
+        |           VocabularyTree.hpp
+        |           vocabularyTreeBuild_test.cpp
+        |           vocabularyTree_test.cpp
+        |
+        +---cmake
+        |   |   AddCompilerFlag.cmake
+        |   |   AliceVisionConfig.cmake.in
+        |   |   CheckCCompilerFlag.cmake
+        |   |   CheckCXXCompilerFlag.cmake
+        |   |   cmake_uninstall.cmake.in
+        |   |   config.hpp.in
+        |   |   CXX11.cmake
+        |   |   FindClp.cmake
+        |   |   FindCoinUtils.cmake
+        |   |   FindFlann.cmake
+        |   |   FindGeogram.cmake
+        |   |   FindLemon.cmake
+        |   |   FindMAGMA.cmake
+        |   |   FindMosek.cmake
+        |   |   FindOpenEXR.cmake
+        |   |   FindOpenGV.cmake
+        |   |   FindOpenImageIO.cmake
+        |   |   FindOsi.cmake
+        |   |   FindSphinx.cmake
+        |   |   FindSSE.cmake
+        |   |   FindSuiteSparse.cmake
+        |   |   FindUncertaintyTE.cmake
+        |   |   Helpers.cmake
+        |   |   MakeBundle.cmake
+        |   |   OptimizeForArchitecture.cmake
+        |   |   version.rc.in
+        |   |
+        |   \---compatibilityCUDA
+        |       |   FindCUDA.cmake
+        |       |
+        |       \---FindCUDA
+        |               make2cmake.cmake
+        |               parse_cubin.cmake
+        |               run_nvcc.cmake
+        |               select_compute_arch.cmake
+        |
+        +---dependencies
+        |   |   CMakeLists.txt
+        |   |
+        |   +---cxsparse
+        |   |   |   CMakeLists.txt
+        |   |   |   README.md
+        |   |   |   README.txt
+        |   |   |
+        |   |   +---Doc
+        |   |   |       ChangeLog
+        |   |   |       lesser.txt
+        |   |   |       License.txt
+        |   |   |
+        |   |   +---Include
+        |   |   |       cs.h
+        |   |   |       SuiteSparse_config.h
+        |   |   |
+        |   |   \---Source
+        |   |           cs_add.c
+        |   |           cs_amd.c
+        |   |           cs_chol.c
+        |   |           cs_cholsol.c
+        |   |           cs_compress.c
+        |   |           cs_convert.c
+        |   |           cs_counts.c
+        |   |           cs_cumsum.c
+        |   |           cs_dfs.c
+        |   |           cs_dmperm.c
+        |   |           cs_droptol.c
+        |   |           cs_dropzeros.c
+        |   |           cs_dupl.c
+        |   |           cs_entry.c
+        |   |           cs_ereach.c
+        |   |           cs_etree.c
+        |   |           cs_fkeep.c
+        |   |           cs_gaxpy.c
+        |   |           cs_happly.c
+        |   |           cs_house.c
+        |   |           cs_ipvec.c
+        |   |           cs_leaf.c
+        |   |           cs_load.c
+        |   |           cs_lsolve.c
+        |   |           cs_ltsolve.c
+        |   |           cs_lu.c
+        |   |           cs_lusol.c
+        |   |           cs_malloc.c
+        |   |           cs_maxtrans.c
+        |   |           cs_multiply.c
+        |   |           cs_norm.c
+        |   |           cs_permute.c
+        |   |           cs_pinv.c
+        |   |           cs_post.c
+        |   |           cs_print.c
+        |   |           cs_pvec.c
+        |   |           cs_qr.c
+        |   |           cs_qrsol.c
+        |   |           cs_randperm.c
+        |   |           cs_reach.c
+        |   |           cs_scatter.c
+        |   |           cs_scc.c
+        |   |           cs_schol.c
+        |   |           cs_spsolve.c
+        |   |           cs_sqr.c
+        |   |           cs_symperm.c
+        |   |           cs_tdfs.c
+        |   |           cs_transpose.c
+        |   |           cs_updown.c
+        |   |           cs_usolve.c
+        |   |           cs_util.c
+        |   |           cs_utsolve.c
+        |   |
+        |   +---flann
+        |   |   |   ChangeLog
+        |   |   |   CMakeLists.txt
+        |   |   |   COPYING
+        |   |   |   README.md
+        |   |   |
+        |   |   +---cmake
+        |   |   |       CMakeLists.txt
+        |   |   |       FindFlann.cmake
+        |   |   |       flann.pc.in
+        |   |   |       flann_utils.cmake
+        |   |   |       uninstall_target.cmake.in
+        |   |   |       UseLATEX.cmake
+        |   |   |
+        |   |   \---src
+        |   |       |   CMakeLists.txt
+        |   |       |
+        |   |       \---cpp
+        |   |           |   CMakeLists.txt
+        |   |           |
+        |   |           \---flann
+        |   |               |   config.h
+        |   |               |   defines.h
+        |   |               |   flann.cpp
+        |   |               |   flann.h
+        |   |               |   flann.hpp
+        |   |               |   flann_cpp.cpp
+        |   |               |   general.h
+        |   |               |
+        |   |               +---algorithms
+        |   |               |       all_indices.h
+        |   |               |       autotuned_index.h
+        |   |               |       center_chooser.h
+        |   |               |       composite_index.h
+        |   |               |       dist.h
+        |   |               |       hierarchical_clustering_index.h
+        |   |               |       kdtree_cuda_3d_index.cu
+        |   |               |       kdtree_cuda_3d_index.h
+        |   |               |       kdtree_cuda_builder.h
+        |   |               |       kdtree_index.h
+        |   |               |       kdtree_single_index.h
+        |   |               |       kmeans_index.h
+        |   |               |       linear_index.h
+        |   |               |       lsh_index.h
+        |   |               |       nn_index.h
+        |   |               |
+        |   |               +---io
+        |   |               |       hdf5.h
+        |   |               |
+        |   |               +---mpi
+        |   |               |       client.h
+        |   |               |       flann_mpi_client.cpp
+        |   |               |       flann_mpi_server.cpp
+        |   |               |       index.h
+        |   |               |       matrix.h
+        |   |               |       queries.h
+        |   |               |       server.h
+        |   |               |
+        |   |               +---nn
+        |   |               |       ground_truth.h
+        |   |               |       index_testing.h
+        |   |               |       simplex_downhill.h
+        |   |               |
+        |   |               \---util
+        |   |                   |   allocator.h
+        |   |                   |   any.h
+        |   |                   |   cutil_math.h
+        |   |                   |   dynamic_bitset.h
+        |   |                   |   heap.h
+        |   |                   |   logger.h
+        |   |                   |   lsh_table.h
+        |   |                   |   matrix.h
+        |   |                   |   object_factory.h
+        |   |                   |   params.h
+        |   |                   |   random.h
+        |   |                   |   result_set.h
+        |   |                   |   sampling.h
+        |   |                   |   saving.h
+        |   |                   |   serialization.h
+        |   |                   |   timer.h
+        |   |                   |
+        |   |                   \---cuda
+        |   |                           heap.h
+        |   |                           result_set.h
+        |   |
+        |   +---histogram
+        |   |       histogram.hpp
+        |   |
+        |   +---htmlDoc
+        |   |       htmlDoc.hpp
+        |   |
+        |   +---lemon
+        |   |   |   AUTHORS
+        |   |   |   CMakeLists.txt
+        |   |   |   INSTALL
+        |   |   |   LICENSE
+        |   |   |   NEWS
+        |   |   |   README
+        |   |   |   README.md
+        |   |   |
+        |   |   +---cmake
+        |   |   |   |   FindCOIN.cmake
+        |   |   |   |   FindGhostscript.cmake
+        |   |   |   |   FindGLPK.cmake
+        |   |   |   |   FindILOG.cmake
+        |   |   |   |   FindSOPLEX.cmake
+        |   |   |   |   LEMONConfig.cmake.in
+        |   |   |   |   version.cmake
+        |   |   |   |   version.cmake.in
+        |   |   |   |
+        |   |   |   \---nsis
+        |   |   |           lemon.ico
+        |   |   |           uninstall.ico
+        |   |   |
+        |   |   \---lemon
+        |   |       |   adaptors.h
+        |   |       |   arg_parser.cc
+        |   |       |   arg_parser.h
+        |   |       |   assert.h
+        |   |       |   base.cc
+        |   |       |   bellman_ford.h
+        |   |       |   bfs.h
+        |   |       |   binomial_heap.h
+        |   |       |   bin_heap.h
+        |   |       |   bucket_heap.h
+        |   |       |   capacity_scaling.h
+        |   |       |   cbc.cc
+        |   |       |   cbc.h
+        |   |       |   christofides_tsp.h
+        |   |       |   circulation.h
+        |   |       |   clp.cc
+        |   |       |   clp.h
+        |   |       |   CMakeLists.txt
+        |   |       |   color.cc
+        |   |       |   color.h
+        |   |       |   concept_check.h
+        |   |       |   config.h.in
+        |   |       |   connectivity.h
+        |   |       |   core.h
+        |   |       |   cost_scaling.h
+        |   |       |   counter.h
+        |   |       |   cplex.cc
+        |   |       |   cplex.h
+        |   |       |   cycle_canceling.h
+        |   |       |   dfs.h
+        |   |       |   dheap.h
+        |   |       |   dijkstra.h
+        |   |       |   dim2.h
+        |   |       |   dimacs.h
+        |   |       |   edge_set.h
+        |   |       |   edmonds_karp.h
+        |   |       |   elevator.h
+        |   |       |   error.h
+        |   |       |   euler.h
+        |   |       |   fib_heap.h
+        |   |       |   fractional_matching.h
+        |   |       |   full_graph.h
+        |   |       |   glpk.cc
+        |   |       |   glpk.h
+        |   |       |   gomory_hu.h
+        |   |       |   graph_to_eps.h
+        |   |       |   greedy_tsp.h
+        |   |       |   grid_graph.h
+        |   |       |   grosso_locatelli_pullan_mc.h
+        |   |       |   hao_orlin.h
+        |   |       |   hartmann_orlin_mmc.h
+        |   |       |   howard_mmc.h
+        |   |       |   hypercube_graph.h
+        |   |       |   insertion_tsp.h
+        |   |       |   karp_mmc.h
+        |   |       |   kruskal.h
+        |   |       |   lemon.pc.in
+        |   |       |   lgf_reader.h
+        |   |       |   lgf_writer.h
+        |   |       |   list_graph.h
+        |   |       |   lp.h
+        |   |       |   lp_base.cc
+        |   |       |   lp_base.h
+        |   |       |   lp_skeleton.cc
+        |   |       |   lp_skeleton.h
+        |   |       |   maps.h
+        |   |       |   matching.h
+        |   |       |   math.h
+        |   |       |   max_cardinality_search.h
+        |   |       |   min_cost_arborescence.h
+        |   |       |   nagamochi_ibaraki.h
+        |   |       |   nauty_reader.h
+        |   |       |   nearest_neighbor_tsp.h
+        |   |       |   network_simplex.h
+        |   |       |   opt2_tsp.h
+        |   |       |   pairing_heap.h
+        |   |       |   path.h
+        |   |       |   planarity.h
+        |   |       |   preflow.h
+        |   |       |   quad_heap.h
+        |   |       |   radix_heap.h
+        |   |       |   radix_sort.h
+        |   |       |   random.cc
+        |   |       |   random.h
+        |   |       |   smart_graph.h
+        |   |       |   soplex.cc
+        |   |       |   soplex.h
+        |   |       |   static_graph.h
+        |   |       |   suurballe.h
+        |   |       |   time_measure.h
+        |   |       |   tolerance.h
+        |   |       |   unionfind.h
+        |   |       |
+        |   |       +---bits
+        |   |       |       alteration_notifier.h
+        |   |       |       array_map.h
+        |   |       |       bezier.h
+        |   |       |       default_map.h
+        |   |       |       edge_set_extender.h
+        |   |       |       enable_if.h
+        |   |       |       graph_adaptor_extender.h
+        |   |       |       graph_extender.h
+        |   |       |       lock.h
+        |   |       |       map_extender.h
+        |   |       |       path_dump.h
+        |   |       |       solver_bits.h
+        |   |       |       traits.h
+        |   |       |       variant.h
+        |   |       |       vector_map.h
+        |   |       |       windows.cc
+        |   |       |       windows.h
+        |   |       |
+        |   |       \---concepts
+        |   |               bpgraph.h
+        |   |               digraph.h
+        |   |               graph.h
+        |   |               graph_components.h
+        |   |               heap.h
+        |   |               maps.h
+        |   |               path.h
+        |   |
+        |   +---MeshSDFilter
+        |   +---nanoflann
+        |   +---osi_clp
+        |   \---vectorGraphics
+        |           CMakeLists.txt
+        |           main.cpp
+        |           svgDrawer.hpp
+        |
+        +---nonFree
+        |   |   CMakeLists.txt
+        |   |
+        |   \---sift
+        |       |   CMakeLists.txt
+        |       |   README.md
+        |       |
+        |       \---vl
+        |               float.th
+        |               generic.c
+        |               generic.h
+        |               host.c
+        |               host.h
+        |               imopv.c
+        |               imopv.h
+        |               imopv_sse2.c
+        |               imopv_sse2.h
+        |               mathop.c
+        |               mathop.h
+        |               mathop_sse2.c
+        |               mathop_sse2.h
+        |               mser.c
+        |               mser.h
+        |               random.c
+        |               random.h
+        |               readme.txt
+        |               sift.c
+        |               sift.h
+        |
+        +---samples
+        |   |   CMakeLists.txt
+        |   |
+        |   +---accv12Demo
+        |   |       ACCVPattern.jpg
+        |   |       CMakeLists.txt
+        |   |       main_openCVFitting.cpp
+        |   |
+        |   +---featuresAKAZEDemo
+        |   |       CMakeLists.txt
+        |   |       main_computeAKAZE.cpp
+        |   |       main_demoAKAZE
+        |   |
+        |   +---featuresRepeatability
+        |   |       CMakeLists.txt
+        |   |       main_repeatabilityDataset.cpp
+        |   |
+        |   +---imageData
+        |   |   +---exifTest
+        |   |   |       100_7100.JPG
+        |   |   |
+        |   |   +---sceauxCastle
+        |   |   |       100_7101.jpg
+        |   |   |       100_7102.jpg
+        |   |   |       K.txt
+        |   |   |       Readme.txt
+        |   |   |
+        |   |   \---stanfordMobileVisualSearch
+        |   |           Ace_0.png
+        |   |           Ace_1.png
+        |   |           Readme.txt
+        |   |
+        |   +---imageDescriberMatches
+        |   |       CMakeLists.txt
+        |   |       main_describeAndMatch.cpp
+        |   |
+        |   +---kvldFilter
+        |   |       CMakeLists.txt
+        |   |       main_kvldFilter.cpp
+        |   |
+        |   +---robustEssential
+        |   |       CMakeLists.txt
+        |   |       main_robustEssential.cpp
+        |   |
+        |   +---robustEssentialBA
+        |   |       CMakeLists.txt
+        |   |       main_robustEssentialBA.cpp
+        |   |
+        |   +---robustEssentialSpherical
+        |   |       CMakeLists.txt
+        |   |       main_robustEssentialSpherical.cpp
+        |   |       sphericalCam.hpp
+        |   |       SponzaLion000.jpg
+        |   |       SponzaLion001.jpg
+        |   |
+        |   +---robustFundamental
+        |   |       CMakeLists.txt
+        |   |       main_robustFundamental.cpp
+        |   |
+        |   +---robustFundamentalGuided
+        |   |       CMakeLists.txt
+        |   |       main_robustFundamentalGuided.cpp
+        |   |
+        |   +---robustHomography
+        |   |       CMakeLists.txt
+        |   |       main_robustHomography.cpp
+        |   |
+        |   +---robustHomographyGrowing
+        |   |       CMakeLists.txt
+        |   |       main_robustHomographyGrowing.cpp
+        |   |
+        |   +---robustHomographyGuided
+        |   |       CMakeLists.txt
+        |   |       main_robustHomographyGuided.cpp
+        |   |
+        |   +---sensorWidthDatabase
+        |   |       CMakeLists.txt
+        |   |       main_parseDatabase.cpp
+        |   |
+        |   +---siftPutativeMatches
+        |   |       CMakeLists.txt
+        |   |       main_siftMatching.cpp
+        |   |
+        |   \---undistoBrown
+        |           CMakeLists.txt
+        |           main_undistoBrown.cpp
+        |
+        \---software
+            |   CMakeLists.txt
+            |
+            +---convert
+            |       CMakeLists.txt
+            |       main_convertFloatDescriptorToUchar.cpp
+            |       main_convertRAW.cpp
+            |       main_convertSfMFormat.cpp
+            |
+            +---export
+            |       CMakeLists.txt
+            |       main_exportAnimatedCamera.cpp
+            |       main_exportCameraFrustums.cpp
+            |       main_exportColoredPointCloud.cpp
+            |       main_exportKeypoints.cpp
+            |       main_exportMatches.cpp
+            |       main_exportMatlab.cpp
+            |       main_exportMeshlab.cpp
+            |       main_exportMeshroomMaya.cpp
+            |       main_exportMVE2.cpp
+            |       main_exportMVSTexturing.cpp
+            |       main_exportPMVS.cpp
+            |       main_exportTracks.cpp
+            |
+            +---pipeline
+            |       CMakeLists.txt
+            |       main_cameraCalibration.cpp
+            |       main_cameraInit.cpp
+            |       main_cameraLocalization.cpp
+            |       main_computeStructureFromKnownPoses.cpp
+            |       main_depthMapEstimation.cpp
+            |       main_depthMapFiltering.cpp
+            |       main_featureExtraction.cpp
+            |       main_featureMatching.cpp
+            |       main_globalSfM.cpp
+            |       main_imageMatching.cpp
+            |       main_incrementalSfM.cpp
+            |       main_meshDecimate.cpp
+            |       main_meshDenoising.cpp
+            |       main_meshFiltering.cpp
+            |       main_meshing.cpp
+            |       main_meshResampling.cpp
+            |       main_prepareDenseScene.cpp
+            |       main_rigCalibration.cpp
+            |       main_rigLocalization.cpp
+            |       main_texturing.cpp
+            |
+            \---utils
+                |   CMakeLists.txt
+                |   main_computeUncertainty.cpp
+                |   main_frustumFiltering.cpp
+                |   main_keyframeSelection.cpp
+                |   main_qualityEvaluation.cpp
+                |   main_rigTransform.cpp
+                |   main_sfmAlignment.cpp
+                |   main_sfmColorHarmonize.cpp
+                |   main_sfmLocalization.cpp
+                |   main_sfmTransform.cpp
+                |   main_split360Images.cpp
+                |   main_voctreeCreation.cpp
+                |   main_voctreeQueryUtility.cpp
+                |   main_voctreeStatistics.cpp
+                |   precisionEvaluationToGt.hpp
+                |
+                +---sfmColorHarmonize
+                |       colorHarmonizeEngineGlobal.cpp
+                |       colorHarmonizeEngineGlobal.hpp
+                |
+                \---sfmHelper
+                        sfmIOHelper.hpp
+                        sfmIOHelper_test.cpp
+                        sfmPlyHelper.hpp
