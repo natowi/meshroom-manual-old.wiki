@@ -15,4 +15,7 @@ Installer: provide full path to exe in settings for rst-preview-pandoc in the _P
 Now we can make edits on the RST files with live preview
 
 
+https://www.typora.io/
+
+
 https://docs.anaconda.com/restructuredtext/detailed/#youtube-videos-and-other-raw-html-in-rst-files
