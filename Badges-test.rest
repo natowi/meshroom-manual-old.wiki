@@ -2,7 +2,6 @@ Counter
 
 .. image:: http://hits.dwyl.io/natowi/meshroom_doc.svg
    :alt: HitCount
-   :target: http://hits.dwyl.io/natowi/meshroom_doc
 
 License
 
