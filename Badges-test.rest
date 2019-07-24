@@ -5,6 +5,7 @@
    :alt: HitCount
 .. image:: https://img.shields.io/github/downloads/natowi/meshroom_doc/total.svg?style=flat-square&color=success
    :alt: GitHub All Releases
+   :target: https://github.com/natowi/meshroom_doc/releases/
 .. image:: https://img.shields.io/github/release-pre/natowi/meshroom_doc.svg?style=flat-square&color=yellow&label=pre-release
    :alt: GitHub release
 .. image:: https://img.shields.io/github/release/natowi/meshroom_doc.svg?style=flat-square&color=green&label=release
