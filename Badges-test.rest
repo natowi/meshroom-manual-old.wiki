@@ -1,0 +1,33 @@
+Counter
+
+.. image:: http://hits.dwyl.io/natowi/meshroom_doc.svg
+   :alt: HitCount
+   :target: http://hits.dwyl.io/natowi/meshroom_doc
+
+License
+
+.. image:: https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue.svg
+   :alt: License: CC BY-SA 4.0
+   :target: https://creativecommons.org/licenses/by-sa/4.0/
+
+
+
+Release download counter
+
+.. image:: https://img.shields.io/github/downloads/natowi/meshroom_doc/total.svg?color=success&style=flat
+   :alt: GitHub All Releases
+
+
+
+Pre-Release version
+
+.. image:: https://img.shields.io/github/release-pre/natowi/meshroom_doc.svg?color=yellow&label=pre-release
+   :alt: GitHub release
+
+
+
+Release version
+
+.. image:: https://img.shields.io/github/release/natowi/meshroom_doc.svg?color=green&label=pre-release
+   :alt: GitHub release
+
