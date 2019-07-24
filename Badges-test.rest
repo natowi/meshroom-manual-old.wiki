@@ -28,6 +28,6 @@ Pre-Release version
 
 Release version
 
-.. image:: https://img.shields.io/github/release/natowi/meshroom_doc.svg?color=green&label=pre-release
+.. image:: https://img.shields.io/github/release/natowi/meshroom_doc.svg?color=green&label=release
    :alt: GitHub release
 
