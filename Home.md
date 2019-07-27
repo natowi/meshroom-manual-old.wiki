@@ -26,4 +26,6 @@ https://docs.anaconda.com/restructuredtext/detailed/#youtube-videos-and-other-ra
 Test
 
 `.. figure:: image.jpg`
-   `:align: center`
+`   :align: center`
+``
+`   Image title`
