@@ -27,5 +27,5 @@ Test
 
 `.. figure:: image.jpg`
 `   :align: center`
-``
+
 `   Image title`
