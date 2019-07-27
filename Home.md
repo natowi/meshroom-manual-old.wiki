@@ -19,3 +19,11 @@ https://www.typora.io/
 
 
 https://docs.anaconda.com/restructuredtext/detailed/#youtube-videos-and-other-raw-html-in-rst-files
+
+----
+
+
+Test
+
+`.. figure:: image.jpg`
+   `:align: center`
